@@ -1,94 +1,46 @@
-Skip to content
-Dev-Oriented
-Organization navigation
-Overview
-Repositories
-1
- (1)
-Projects
-Packages
-Teams
-People
-1
- (1)
-Insights
-Settings
-@Dev-Oriented
-Dev Oriented
-Remote-first software dev: custom software, web dev, AI automation & AI development.
- Pakistan
- http://devoriented.com/
- devorientedofficial
- in/devoriented
- profile.php?id=61591433404533
- devoriented01@gmail.com
+<div align="center">
 
-We think you’re gonna like it here.
-We’ve suggested some tasks here in your organization's overview to help you get started.
+# Dev-Oriented
+### Your Logic, Our Blueprint
 
-Invite your people
+Remote-first software development company specializing in custom software, web development, and AI-powered automation and AI development.
 
-Invite your first member
-Find people by their GitHub username or email address.
-Customize members' permissions
-Set everyone’s base permissions for your code.
-Collaborative coding
+[![Website](https://img.shields.io/badge/Website-devoriented.com-blue)](http://devoriented.com/)
+[![Instagram](https://img.shields.io/badge/Instagram-@devorientedofficial-E4405F)](https://www.instagram.com/devorientedofficial/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dev--Oriented-0A66C2)](https://www.linkedin.com/in/devoriented/)
+[![Facebook](https://img.shields.io/badge/Facebook-Dev--Oriented-1877F2)](https://www.facebook.com/profile.php?id=61591433404533)
+[![Email](https://img.shields.io/badge/Email-devoriented01%40gmail.com-D14836)](mailto:devoriented01@gmail.com)
 
-See more about collaborative coding
+</div>
 
-Create a pull request
-Propose and collaborate on changes to a repository.
+---
 
-Create a branch protection rule
-Enforce certain workflows for one or more branches.
-Automation and CI/CD
+## About Us
 
-See more about automation and CI/CD
+We're a remote-first software development company helping businesses turn ideas into reliable, scalable technology. From concept to deployment, we turn your logic into a working blueprint — built right, built to scale.
 
-Auto-assign new issues
-Try automatically assigning work with GitHub Actions.
+## What We Do
 
-Run a continuous integration test
-Validate your code using a CI workflow.
-Discover new GitHub features
+- **Custom Software Development** — Tailored solutions built around your business logic
+- **Web Development** — Modern, responsive, and scalable web applications
+- **AI Automation** — Streamlining workflows with intelligent automation
+- **AI Development** — Building and integrating AI-powered features and tools
 
-See all features 
-GitHub Security Icon
-Security
-GitHub Apps Icon
-Client apps
-GitHub Project Management Icon
-Project management
-GitHub Team Administration Icon
-Team administration
-GitHub Community Icon
-Community
-You are viewing the README and pinned repositories as a public user.
-You can 
- or 
- visible to anyone.
-You can  on this page and bring them back later.
-Discussions
-Set up discussions to engage with your community!
+## Tech Stack
 
-Turn on discussions
-Repositories
-Dev-Oriented
-0 Updated now
-Import
-People
-@dev4oriented
-Top languages
- HTML
-Footer
-© 2026 GitHub, Inc.
-Footer navigation
-Terms
-Privacy
-Security
-Status
-Community
-Docs
-Contact
-Manage cookies
-Do not share my personal information
+Add your core languages/frameworks/tools here, e.g.:
+
+`JavaScript` `TypeScript` `Python` `React` `Node.js` `Next.js` `TailwindCSS` `OpenAI API` `Docker`
+
+## Get in Touch
+
+We're open to collaborations and project inquiries.
+
+📧 [devoriented01@gmail.com](mailto:devoriented01@gmail.com)
+🌐 [devoriented.com](http://devoriented.com/)
+
+---
+
+<div align="center">
+<sub>Your Logic, Our Blueprint</sub>
+</div>
